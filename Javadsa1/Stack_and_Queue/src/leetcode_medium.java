@@ -5,8 +5,8 @@ public class leetcode_medium {
 
     public static void main(String[] args) {
 
- //----------------------------------------------------------------------------------------
- // question:-https://leetcode.com/problems/decode-string/description/
+        //----------------------------------------------------------------------------------------
+        // question:-https://leetcode.com/problems/decode-string/description/
 
 //String s="2[a]4[ac2[b]e]er";
 //Stack <String> decoder=new Stack<>();
@@ -84,8 +84,8 @@ public class leetcode_medium {
 //
 ////to be done
 
- //----------------------------------------------------------------------------------------
- //question:-https://leetcode.com/problems/asteroid-collision/description/
+        //----------------------------------------------------------------------------------------
+        //question:-https://leetcode.com/problems/asteroid-collision/description/
 
 //        Stack<Integer> ast=new Stack<>();
 //
@@ -150,9 +150,9 @@ public class leetcode_medium {
 //        System.out.println(arr);
 
 
- //----------------------------------------------------------------------------------------
+        //----------------------------------------------------------------------------------------
 
-     //question:-https://leetcode.com/problems/132-pattern/description/
+        //question:-https://leetcode.com/problems/132-pattern/description/
 
 //     int [] num={3,1,4,2};
 //
@@ -201,8 +201,7 @@ public class leetcode_medium {
 //        }
 
 
-
- //----------------------------------------------------------------------------------------
+        //----------------------------------------------------------------------------------------
         //question:-https://leetcode.com/problems/132-pattern/description/
 
 
@@ -241,8 +240,8 @@ public class leetcode_medium {
 //        {
 //            System.out.println("Not found it");
 //        }
-        
- //----------------------------------------------------------------------------------------
+
+        //----------------------------------------------------------------------------------------
 
 //      //  question:-https://leetcode.com/problems/find-the-most-competitive-subsequence/description/
 //
@@ -301,7 +300,7 @@ public class leetcode_medium {
 //         }
 //        System.out.println(a.reversed());
 
- //----------------------------------------------------------------------------------------
+        //----------------------------------------------------------------------------------------
 // // Question :- https://www.geeksforgeeks.org/problems/circular-tour-1587115620/1
 //
 //Stack <Integer> position=new Stack<>();
@@ -343,7 +342,7 @@ public class leetcode_medium {
 //        else
 //        System.out.println(valid);
 //
- //----------------------------------------------------------------------------------------
+        //----------------------------------------------------------------------------------------
 ////question:-https://leetcode.com/problems/task-scheduler/description/
 //
 //        String arr[]={"A","C","A","B","D","B"};
@@ -432,7 +431,7 @@ public class leetcode_medium {
 //        System.out.println("End");
 //        System.out.println("Min CPU INTERVAL = "+min_CpuInterval);
 
- //----------------------------------------------------------------------------------------
+        //----------------------------------------------------------------------------------------
 //  //question:-https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1
 //
 //  int [] arr={10, 4, 5, 90, 120, 80};
@@ -465,14 +464,15 @@ public class leetcode_medium {
 //        System.out.println(stockSpans.reversed());
 //
 
- //----------------------------------------------------------------------------------------
-// question:https://www.geeksforgeeks.org/problems/max-rectangle/1
-
-
+        //----------------------------------------------------------------------------------------
+//// question:https://www.geeksforgeeks.org/problems/max-rectangle/1
+//
+//
 // int[][] mat = {
-//                {0, 1, 1},
-//                {1, 1, 1},
-//                {0, 1, 1}
+//                {0, 1, 1,0},
+//                {1, 1, 1,1},
+//                {1, 1, 1,1},
+//                {1, 1, 0,0}
 //        };
 //
 //
@@ -486,28 +486,192 @@ public class leetcode_medium {
 //     }
 // }
 //
-//    Stack<Integer> horizontal=new Stack<>();
-//   for(int i=mat_h.length;i>-1;i--)
-//   {
-//       horizontal.push(i);
-//   }
+//int max=0;
+// int [][] mat_hProcessed=new int[mat.length][mat[0].length];
+// int [][] mat_vProcessed=new int[mat.length][mat[0].length];
 //
-// Stack<Integer> Vertical =new Stack<>();
-//        for(int i=mat_h.length;i>-1;i--)
-//        {
-//            Vertical.push(i);
-//        }
-//
-// int max_sum=0;
-//
-// // Horizontal analysis
-//
-//        while(!horizontal.isEmpty())
-//        {
-//
-//        }
-
+// for(int i=0;i<mat.length;i++)
+// {
+//     for(int j=0;j<mat[0].length;j++)
+//     {
+//         if(i==0)
+//         {
+//             mat_hProcessed[i][j]=mat_h[i][j];
+//         }
+//         else
+//         {
+//             if(mat_h[i][j]==1)
+//             {
+//                 mat_hProcessed[i][j]=mat_h[i-1][j]+1;
+//             }
+//             else
+//             {
+//                 mat_hProcessed[i][j]=mat_h[i][j];
+//             }
+//         }
+//     }
+//     int sum=0;
+//     for(int k=0;k<mat[0].length;k++)
+//     {
+//         sum+=mat_hProcessed[i][k];
+//     }
+//     if(max<sum)
+//     {
+//         max=sum;
+//     }
+// }
+// for(int i=0;i<mat.length;i++)
+// {
+//     for(int j=0;j<mat[0].length;j++)
+//     {
+//         if(i==0)
+//         {
+//             mat_vProcessed[i][j]=mat_v[i][j];
+//         }
+//         else
+//         {
+//             if(mat_v[i][j]==1)
+//             {
+//                 mat_vProcessed[i][j]=mat_v[i-1][j]+1;
+//             }
+//             else
+//             {
+//                 mat_vProcessed[i][j]=mat_v[i][j];
+//             }
+//         }
+//     }
+//     int sum=0;
+//     for(int k=0;k<mat[0].length;k++)
+//     {
+//         sum+=mat_vProcessed[i][k];
+//     }
+//     if(max<sum)
+//     {
+//         max=sum;
+//     }
+// }
+//        System.out.println(max);
 //-----------------------------------------------------------------------------------
+// //question:-https://www.geeksforgeeks.org/problems/the-celebrity-problem/1
+//
+//
+//        int mat[][]={{1, 1},
+//                     {1, 1}};
+//
+//        if(mat.length==1 && mat[0].length==1)
+//        {
+//            System.out.println(0);
+//        }
+//
+//        else {
+//            Stack<Integer> known = new Stack<>();
+//            Queue<Integer> knows = new LinkedList<>();
+//            ArrayList<Integer> celebrity = new ArrayList<>();
+//            for (int i = 0; i < mat.length; i++) {
+//                for (int j = 0; j < mat[0].length; j++) {
+//                    if (i != j && mat[i][j] == 1) {
+//                        knows.offer(i);
+//                        known.add(j);
+//                    }
+//                }
+//            }
+//            while (!known.isEmpty()) {
+//                int celeb = known.pop();
+//                boolean check = true;
+//                for (int i = 0; i < knows.size(); i++) {
+//                    if (celeb == knows.peek()) {
+//                        check = false;
+//                        break;
+//
+//                    }
+//                    knows.offer(knows.remove());
+//                }
+//                if (check) {
+//                    if (celebrity.isEmpty()) {
+//                        celebrity.add(celeb);
+//                    } else {
+//                        boolean find = true;
+//                        for (int i = 0; i < celebrity.size(); i++) {
+//                            if (celebrity.get(i) == celeb) {
+//                                find = false;
+//                                break;
+//                            }
+//                        }
+//                        if (find) {
+//                            celebrity.add(celeb);
+//                        }
+//                    }
+//                }
+//            }
+//            if(celebrity.isEmpty())
+//            {
+//                System.out.println(-1);
+//            }
+//            else {
+//                System.out.println(celebrity);
+//            }
+//        }
+// -----------------------------------------------------------------------------------
+// question:-https://leetcode.com/problems/binary-tree-right-side-view/description/
+
+//
+//        int Stack<Integer> right_node=new Stack<>();
+//        int count=0;
+//        TreeNode temp=root;
+//        while(temp!=null)
+//        {
+//            if(temp==root)
+//            {
+//                right_node.push(root.val);
+//            }
+//            else
+//            {
+//                if(temp.right!=null)
+//                {
+//                    TreeNode head=temp.right;
+//                    while(head!=null)
+//                    {
+//                        right_node.push(head.val);
+//                        count+=1;
+//                        if(head.right!=null)
+//                        {
+//                            head=head.right;
+//                        }
+//                        else if(head.left!.null)
+//                        {
+//                            head=head.left;
+//                        }
+//            else
+//                        {
+//                            head=null;
+//                        }
+//                    }
+//
+//                }
+//                else
+//                {
+//                    for(int i=0;i<count;i++)
+//                    {
+//
+//                        if(temp.left!=null)
+//                        {
+//                            temp=temp.left;
+//                        }
+//                        else if(temp.right!=null)
+//                        {
+//                            temp=temp.right;
+//                        }
+//                        else
+//                        {
+//                            temp=null;
+//                            break;
+//                        }
+//                    }
+//                }
+//            }
+//        }
+//    }
+// -----------------------------------------------------------------------------------
 
 //question:-https://leetcode.com/problems/snakes-and-ladders/description/
 
@@ -554,7 +718,62 @@ public class leetcode_medium {
 
 
  //----------------------------------------------------------------------------------------
- //----------------------------------------------------------------------------------------
+//  // question:-https://www.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram-1587115620/1
+//
+//int arr[]={3};
+//int max=0;
+//for(int i=0;i<arr.length;i++)
+//{
+//    if(arr[i]>max)
+//    {
+//        max=arr[i];
+//    }
+//}
+//Stack<Integer> checker=new Stack<>();
+//
+//int pointer=0;
+//
+//while(!(pointer>=arr.length))
+//{
+//    int tillnow=arr[pointer];
+//    int start=arr[pointer];
+//    checker.add(start);
+//    int reverse=pointer;
+//     int k=1;
+//     int i=1;
+//    while(true)
+//    {
+//        if((pointer+i<arr.length && arr[pointer+i]> checker.peek() )||  (reverse -k > -1 && arr[reverse -k] > checker.peek()) ) {
+//
+//            if (reverse - k > -1 && arr[reverse - k] > checker.peek()) {
+//                tillnow += start;
+//
+//                k++;
+//            }
+//            if(pointer+i<arr.length && arr[pointer+i]> checker.peek())
+//            {
+//                tillnow += start;
+//                i++;
+//
+//            }
+//            if (tillnow > max) {
+//                max = tillnow;
+//            }
+//        }
+//     else
+//        {
+//            checker.removeAllElements();
+//            break;
+//        }
+//    }
+//    pointer++;
+//
+//}
+//
+//        System.out.println(max);
+ // ----------------------------------------------------------------------------------------
+
+
     }
 //-----------------------------------------------------------------------------------------
 //function of  question:-https://leetcode.com/problems/snakes-and-ladders/description/

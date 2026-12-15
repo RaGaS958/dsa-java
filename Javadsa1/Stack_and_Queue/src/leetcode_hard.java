@@ -1,7 +1,4 @@
-import java.util.ArrayList;
-import java.util.LinkedList;
-import java.util.Queue;
-import java.util.Stack;
+import java.util.*;
 
 public class leetcode_hard {
 
@@ -88,6 +85,95 @@ public class leetcode_hard {
 
 
 //----------------------------------------------------------------------------------------
+//question:-https://www.geeksforgeeks.org/problems/card-rotation5834/1
+// int n=4;
+//
+// ArrayList<Integer> result=new ArrayList<>();
+// Deque<Integer> intial_arrangement =new LinkedList<>();
+// for(int i=1;i<=n;i++)
+// {
+//     intial_arrangement.add(i);
+// }
+// int k=1;
+// int temp=0;
+// while(intial_arrangement.size()!=1)
+// {
+//     for(int i=0;i<k;i++)
+//     {
+//
+//         intial_arrangement.add(intial_arrangement.remove());
+//     }
+// }
+//
+
+
+// ----------------------------------------------------------------------------------------
+// questions:-https://www.geeksforgeeks.org/dsa/minimum-steps-reach-target-knight/
+
+//  int n=3;
+//  int start[]={3,3};
+//  int end[]={1,2};
+//
+// // top=-1;
+// // bottom=n;
+// // right=n;
+// // left=-1;
+//  Stack<int[]> moveSets=new Stack<>();
+//  moveSets.add(start);
+//  Boolean check=true;
+//  while(true)
+//{
+//    int move[]=moveSets.peek();
+//    int [] LeftBottom;
+//    int [] BottomLeft;
+//    int [] BottomRight;
+//    int [] LeftRight;
+//    int [] TopLeft;
+//    int [] LeftTop;
+//    int [] TopRight;
+//    int [] RightTop;
+//    if(end[0]>=moveSets.peek()[0])
+//    {
+//        if(end[1]<=moveSets.peek()[1])
+//        {
+//            BottomLeft={move[0]+2,move[1]-1};
+//            LeftBottom={move[0]+1,move[1]-2};
+//        }
+//        else
+//        {
+//            BottomRight={move[0]+2,move[1]+1};
+//            LeftRight={move[0]+1,move[1]+2};
+//        }
+//    }
+//    else
+//    {
+//        if(end[1]<=moveSets.peek()[1])
+//        {
+//                  TopLeft={move[0]-2,move[1]-1};
+//                  LeftTop={move[0]-1,move[1]-2};
+//        }
+//        else
+//
+//        {
+//             TopRight={move[0]-2,move[1]+1};
+//             RightTop={move[0]-1,move[1]+2};
+//        }
+//    }
+//
+//
+//
+//
+//
+//
+// }
+//
+//
+
+
+// ----------------------------------------------------------------------------------------
+// ----------------------------------------------------------------------------------------
+// ----------------------------------------------------------------------------------------
+// ----------------------------------------------------------------------------------------
 
 
     }
