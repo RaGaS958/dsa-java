@@ -99,6 +99,29 @@ public class BST {
                 return Math.abs(height(node.left)-height(node.right))<=1 && balanced(node.right) && balanced(node.left);
         }
 
+           public void populate(int []arr)
+           {
+               for(int i=0;i<arr.length;i++)
+               {
+                   this.populate(arr[i]);
+               }
+           }
+
+
+           public void populateSorted(int [] arr,int start,int end)
+           {
+               if(end>=start)
+               {
+                   return;
+               }
+               int mid=(start+end)/2;
+               //inserting mid element
+               this.populate(arr[mid]);
+               //left side
+               populateSorted(arr,start,mid-1);
+               //right side
+               populateSorted(arr,mid+1,end);
+           }
 
 
 
