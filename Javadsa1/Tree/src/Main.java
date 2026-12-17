@@ -10,10 +10,10 @@ public static void main(String[] args) {
 //    tree.populate(sc);
 
     BST tree=new BST();
-    tree.populate(5);
-    tree.populate(4);
-    tree.populate(7);
-    tree.display();
+     tree.populateSorted(new  int[]{1,2,3,4,5,6,7},0,6);
+     tree.preorder();
+     tree.inorder();
+     tree.postorder();
 
 
 

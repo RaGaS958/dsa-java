@@ -110,7 +110,7 @@ public class BST {
 
            public void populateSorted(int [] arr,int start,int end)
            {
-               if(end>=start)
+               if(end<start)
                {
                    return;
                }
@@ -122,7 +122,54 @@ public class BST {
                //right side
                populateSorted(arr,mid+1,end);
            }
+            public void preorder()
+            {
+                preorder(root);
+                System.out.println();
+            }
+            private void preorder(Node node)
+            {
+                if (node==null)
+                {
+                 return;
+                }
+                System.out.print(node.value+" ");
+                preorder(node.left);
+                preorder(node.right);
 
+            }
+            public void inorder()
+            {
+                inorder(root);
+                System.out.println();
+            }
+            private void inorder(Node node)
+            {
+                if (node==null)
+                {
+                 return;
+                }
+                inorder(node.left);
+                System.out.print(node.value+" ");
+                inorder(node.right);
+
+            }
+            public void postorder()
+            {
+                postorder(root);
+                System.out.println();
+            }
+            private void postorder(Node node)
+            {
+                if (node==null)
+                {
+                 return;
+                }
+                postorder(node.left);
+                postorder(node.right);
+                System.out.print(node.value+" ");
+
+            }
 
 
 
